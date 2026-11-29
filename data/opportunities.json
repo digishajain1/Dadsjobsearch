@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:27:31.820Z",
+  "generatedAt": "2026-11-29T07:49:50.145Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -124,6 +124,22 @@
       "relevanceScore": 70
     },
     {
+      "id": "remoteok-1138245",
+      "title": "Senior Research Director, Customer Success",
+      "company": "NielsenIQ",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245",
+      "postedDate": "2026-11-28T04:00:45+00:00",
+      "keywords": [
+        "customer support"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138221",
       "title": "Director, Sales - Retail Merchandising Analytics",
       "company": "NielsenIQ",
@@ -182,22 +198,6 @@
       "source": "RemoteOK",
       "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173",
       "postedDate": "2026-11-26T07:40:15+00:00",
-      "keywords": [
-        "programming"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138171",
-      "title": "Head of Professional Services, NICE",
-      "company": "TTEC Digital",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-professional-services-nice-ttec-digital-1138171",
-      "postedDate": "2026-11-26T07:00:16+00:00",
       "keywords": [
         "programming"
       ],
