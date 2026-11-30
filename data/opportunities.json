@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:46:24.664Z",
+  "generatedAt": "2026-11-30T08:50:41.756Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -124,6 +124,22 @@
       "relevanceScore": 70
     },
     {
+      "id": "remoteok-1138342",
+      "title": "Regional Payroll Director, Americas",
+      "company": "NielsenIQ",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-regional-payroll-director-americas-nielseniq-1138342",
+      "postedDate": "2026-11-29T03:20:43+00:00",
+      "keywords": [
+        "programming"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138245",
       "title": "Senior Research Director, Customer Success",
       "company": "NielsenIQ",
@@ -182,22 +198,6 @@
       "source": "RemoteOK",
       "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-director-client-service-fit-bounteous-1138177",
       "postedDate": "2026-11-26T09:00:08+00:00",
-      "keywords": [
-        "programming"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138173",
-      "title": "Director of Software Engineering",
-      "company": "Warner Music Group",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173",
-      "postedDate": "2026-11-26T07:40:15+00:00",
       "keywords": [
         "programming"
       ],
