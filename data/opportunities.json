@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:50:41.756Z",
+  "generatedAt": "2026-12-01T02:53:49.167Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -124,6 +124,22 @@
       "relevanceScore": 70
     },
     {
+      "id": "remoteok-1138356",
+      "title": "Regional Director of Clinical Operations (West Coast) - Remote",
+      "company": "M3USA",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-regional-director-of-clinical-operations-west-coast-remote-m3usa-1138356",
+      "postedDate": "2026-11-30T02:40:45+00:00",
+      "keywords": [
+        "exec"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138342",
       "title": "Regional Payroll Director, Americas",
       "company": "NielsenIQ",
@@ -184,22 +200,6 @@
       "postedDate": "2026-11-26T14:00:17+00:00",
       "keywords": [
         "marketing"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138177",
-      "title": "Senior Director, Client Service (FIT)",
-      "company": "Bounteous",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-director-client-service-fit-bounteous-1138177",
-      "postedDate": "2026-11-26T09:00:08+00:00",
-      "keywords": [
-        "programming"
       ],
       "relevanceScore": 65
     }
