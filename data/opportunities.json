@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:12:54.336Z",
+  "generatedAt": "2026-12-04T13:28:07.784Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -151,50 +151,66 @@
       "relevanceScore": 70
     },
     {
-      "id": "remoteok-1138356",
-      "title": "Regional Director of Clinical Operations (West Coast) - Remote",
-      "company": "M3USA",
+      "id": "remoteok-1138518",
+      "title": "Director, Sales - Retail Analytics/Retail Media",
+      "company": "NielsenIQ",
       "location": "Remote",
       "type": "Executive",
       "sector": "Digital Infrastructure",
       "salaryLpa": 65,
       "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-regional-director-of-clinical-operations-west-coast-remote-m3usa-1138356",
-      "postedDate": "2026-11-30T02:40:45+00:00",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518",
+      "postedDate": "2026-12-03T12:40:25+00:00",
+      "keywords": [
+        "customer support"
+      ],
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1138508",
+      "title": "Head of Integrated Marketing",
+      "company": "ONE",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-integrated-marketing-one-1138508",
+      "postedDate": "2026-12-03T09:20:06+00:00",
+      "keywords": [
+        "marketing"
+      ],
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1138488",
+      "title": "Director, Total Rewards & People",
+      "company": "Azul",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-total-rewards-people-azul-1138488",
+      "postedDate": "2026-12-03T03:20:50+00:00",
       "keywords": [
         "exec"
       ],
       "relevanceScore": 65
     },
     {
-      "id": "remoteok-1138342",
-      "title": "Regional Payroll Director, Americas",
-      "company": "NielsenIQ",
+      "id": "remoteok-1138485",
+      "title": "Director, Data Strategy",
+      "company": "Bounteous",
       "location": "Remote",
       "type": "Executive",
       "sector": "Digital Infrastructure",
       "salaryLpa": 65,
       "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-regional-payroll-director-americas-nielseniq-1138342",
-      "postedDate": "2026-11-29T03:20:43+00:00",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-data-strategy-bounteous-1138485",
+      "postedDate": "2026-12-03T02:20:21+00:00",
       "keywords": [
-        "programming"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138245",
-      "title": "Senior Research Director, Customer Success",
-      "company": "NielsenIQ",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245",
-      "postedDate": "2026-11-28T04:00:45+00:00",
-      "keywords": [
-        "customer support"
+        "product"
       ],
       "relevanceScore": 65
     }
