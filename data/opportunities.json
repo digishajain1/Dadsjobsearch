@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:28:07.784Z",
+  "generatedAt": "2026-12-05T08:13:29.361Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -135,34 +135,34 @@
       "relevanceScore": 70
     },
     {
-      "id": "remoteok-1138424",
-      "title": "VP, Product Management",
-      "company": "6sense",
+      "id": "remoteok-1138551",
+      "title": "Cloud Alliances Director",
+      "company": "Docker",
       "location": "Remote",
       "type": "Executive",
       "sector": "Digital Infrastructure",
       "salaryLpa": 65,
       "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-vp-product-management-6sense-1138424",
-      "postedDate": "2026-12-01T23:00:46+00:00",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-cloud-alliances-director-docker-1138551",
+      "postedDate": "2026-12-04T06:20:04+00:00",
       "keywords": [
-        "product"
+        "sales"
       ],
-      "relevanceScore": 70
+      "relevanceScore": 65
     },
     {
-      "id": "remoteok-1138518",
-      "title": "Director, Sales - Retail Analytics/Retail Media",
-      "company": "NielsenIQ",
+      "id": "remoteok-1138528",
+      "title": "Director, Outbound Operations & Growth Development",
+      "company": "Foodsmart",
       "location": "Remote",
       "type": "Executive",
       "sector": "Digital Infrastructure",
       "salaryLpa": 65,
       "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518",
-      "postedDate": "2026-12-03T12:40:25+00:00",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
+      "postedDate": "2026-12-04T00:00:07+00:00",
       "keywords": [
-        "customer support"
+        "marketing"
       ],
       "relevanceScore": 65
     },
