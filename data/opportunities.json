@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:13:29.361Z",
+  "generatedAt": "2026-12-05T20:47:25.809Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,31 +108,20 @@
       "relevanceScore": 90
     },
     {
-      "id": "remoteok-1138427",
-      "title": "VP Project Delivery",
-      "company": "Avalere Health ",
+      "id": "remoteok-1138568",
+      "title": "Growth Marketing Director",
+      "company": "Miratech",
       "location": "Remote",
       "type": "Executive",
       "sector": "Digital Infrastructure",
       "salaryLpa": 65,
       "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-vp-project-delivery-avalere-health-1138427",
-      "postedDate": "2026-12-02T00:00:20+00:00",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-growth-marketing-director-miratech-1138568",
+      "postedDate": "2026-12-04T11:40:27+00:00",
       "keywords": [
-        "design",
-        "education",
-        "customer support",
-        "marketing",
-        "finance",
-        "c",
-        "scheme",
-        "exec",
-        "senior",
-        "ops",
-        "medical",
-        "digital nomad"
+        "marketing"
       ],
-      "relevanceScore": 70
+      "relevanceScore": 65
     },
     {
       "id": "remoteok-1138551",
