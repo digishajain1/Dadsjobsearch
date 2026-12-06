@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:47:25.809Z",
+  "generatedAt": "2026-12-06T07:58:35.286Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,6 +108,54 @@
       "relevanceScore": 90
     },
     {
+      "id": "remoteok-1138605",
+      "title": "Head of Solutions Architecture - APJ",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605",
+      "postedDate": "2026-12-05T07:40:03+00:00",
+      "keywords": [
+        "product"
+      ],
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1138591",
+      "title": "Regional Sales Director, Growth (Germany)",
+      "company": "Grafana Labs",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591",
+      "postedDate": "2026-12-05T03:00:12+00:00",
+      "keywords": [
+        "sales"
+      ],
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1138584",
+      "title": "Head of Global Campaigns",
+      "company": "Asana",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
+      "postedDate": "2026-12-05T00:40:04+00:00",
+      "keywords": [
+        "marketing"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138568",
       "title": "Growth Marketing Director",
       "company": "Miratech",
@@ -152,54 +200,6 @@
       "postedDate": "2026-12-04T00:00:07+00:00",
       "keywords": [
         "marketing"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138508",
-      "title": "Head of Integrated Marketing",
-      "company": "ONE",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-integrated-marketing-one-1138508",
-      "postedDate": "2026-12-03T09:20:06+00:00",
-      "keywords": [
-        "marketing"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138488",
-      "title": "Director, Total Rewards & People",
-      "company": "Azul",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-total-rewards-people-azul-1138488",
-      "postedDate": "2026-12-03T03:20:50+00:00",
-      "keywords": [
-        "exec"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138485",
-      "title": "Director, Data Strategy",
-      "company": "Bounteous",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-data-strategy-bounteous-1138485",
-      "postedDate": "2026-12-03T02:20:21+00:00",
-      "keywords": [
-        "product"
       ],
       "relevanceScore": 65
     }
