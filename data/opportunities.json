@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:49:06.674Z",
+  "generatedAt": "2026-12-07T08:45:49.473Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,6 +108,62 @@
       "relevanceScore": 90
     },
     {
+      "id": "remoteok-1138656",
+      "title": "VP of Business Development and Admissions",
+      "company": "MeBe",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656",
+      "postedDate": "2026-12-06T08:00:05+00:00",
+      "keywords": [
+        "exec",
+        "customer support",
+        "marketing",
+        "speech",
+        "education",
+        "ops",
+        "bus dev",
+        "sales",
+        "medical"
+      ],
+      "relevanceScore": 70
+    },
+    {
+      "id": "remoteok-1138657",
+      "title": "Director - Product Management",
+      "company": "WNS Global Services",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-product-management-wns-global-services-1138657",
+      "postedDate": "2026-12-06T08:20:04+00:00",
+      "keywords": [
+        "product"
+      ],
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1138654",
+      "title": "Director, Credit Service Operations",
+      "company": "Altisource",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+      "postedDate": "2026-12-06T07:40:04+00:00",
+      "keywords": [
+        "exec"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138628",
       "title": "Director, Strategy & Operations",
       "company": "Urrly",
@@ -150,54 +206,6 @@
       "source": "RemoteOK",
       "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591",
       "postedDate": "2026-12-05T03:00:12+00:00",
-      "keywords": [
-        "sales"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138584",
-      "title": "Head of Global Campaigns",
-      "company": "Asana",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
-      "postedDate": "2026-12-05T00:40:04+00:00",
-      "keywords": [
-        "marketing"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138568",
-      "title": "Growth Marketing Director",
-      "company": "Miratech",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-growth-marketing-director-miratech-1138568",
-      "postedDate": "2026-12-04T11:40:27+00:00",
-      "keywords": [
-        "marketing"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138551",
-      "title": "Cloud Alliances Director",
-      "company": "Docker",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-cloud-alliances-director-docker-1138551",
-      "postedDate": "2026-12-04T06:20:04+00:00",
       "keywords": [
         "sales"
       ],
