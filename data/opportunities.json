@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:45:49.473Z",
+  "generatedAt": "2026-12-08T02:26:26.115Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -132,6 +132,22 @@
       "relevanceScore": 70
     },
     {
+      "id": "remoteok-1138674",
+      "title": "Account Director",
+      "company": "Gravity Global",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
+      "postedDate": "2026-12-06T14:00:04+00:00",
+      "keywords": [
+        "programming"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138657",
       "title": "Director - Product Management",
       "company": "WNS Global Services",
@@ -192,22 +208,6 @@
       "postedDate": "2026-12-05T07:40:03+00:00",
       "keywords": [
         "product"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138591",
-      "title": "Regional Sales Director, Growth (Germany)",
-      "company": "Grafana Labs",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-regional-sales-director-growth-germany-grafana-labs-1138591",
-      "postedDate": "2026-12-05T03:00:12+00:00",
-      "keywords": [
-        "sales"
       ],
       "relevanceScore": 65
     }
