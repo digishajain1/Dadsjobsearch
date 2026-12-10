@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:50:45.115Z",
+  "generatedAt": "2026-12-10T03:27:13.737Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,28 +108,77 @@
       "relevanceScore": 90
     },
     {
-      "id": "remoteok-1138656",
-      "title": "VP of Business Development and Admissions",
-      "company": "MeBe",
+      "id": "remoteok-1138789",
+      "title": "Director of Partner Engagement",
+      "company": "PeopleGrove",
       "location": "Remote",
       "type": "Executive",
       "sector": "Digital Infrastructure",
       "salaryLpa": 65,
       "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656",
-      "postedDate": "2026-12-06T08:00:05+00:00",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789",
+      "postedDate": "2026-12-09T00:20:18+00:00",
+      "keywords": [
+        "customer support"
+      ],
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1138785",
+      "title": "Head of Design Growth",
+      "company": "Owner.com",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
+      "postedDate": "2026-12-09T00:00:11+00:00",
+      "keywords": [
+        "design",
+        "marketing",
+        "ios",
+        "sys admin",
+        "infosec",
+        "recruiter",
+        "dev",
+        "finance",
+        "mobile",
+        "exec",
+        "android",
+        "sales",
+        "shopify",
+        "digital nomad"
+      ],
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1138772",
+      "title": "Associate Director of Clinical Product Strategy",
+      "company": "Ro",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772",
+      "postedDate": "2026-12-08T16:00:05+00:00",
       "keywords": [
         "exec",
-        "customer support",
-        "marketing",
-        "speech",
+        "design",
         "education",
-        "ops",
-        "bus dev",
-        "sales",
-        "medical"
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "senior",
+        "legal",
+        "medical",
+        "recruiter",
+        "engineer",
+        "digital nomad"
       ],
-      "relevanceScore": 70
+      "relevanceScore": 65
     },
     {
       "id": "remoteok-1138706",
@@ -176,38 +225,6 @@
       "postedDate": "2026-12-06T08:20:04+00:00",
       "keywords": [
         "product"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138654",
-      "title": "Director, Credit Service Operations",
-      "company": "Altisource",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
-      "postedDate": "2026-12-06T07:40:04+00:00",
-      "keywords": [
-        "exec"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138628",
-      "title": "Director, Strategy & Operations",
-      "company": "Urrly",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
-      "postedDate": "2026-12-05T15:20:04+00:00",
-      "keywords": [
-        "exec"
       ],
       "relevanceScore": 65
     }
