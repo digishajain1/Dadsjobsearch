@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:27:13.737Z",
+  "generatedAt": "2026-12-11T06:01:56.940Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -191,38 +191,6 @@
       "source": "RemoteOK",
       "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
       "postedDate": "2026-12-07T08:00:07+00:00",
-      "keywords": [
-        "product"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138674",
-      "title": "Account Director",
-      "company": "Gravity Global",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
-      "postedDate": "2026-12-06T14:00:04+00:00",
-      "keywords": [
-        "programming"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138657",
-      "title": "Director - Product Management",
-      "company": "WNS Global Services",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-product-management-wns-global-services-1138657",
-      "postedDate": "2026-12-06T08:20:04+00:00",
       "keywords": [
         "product"
       ],
