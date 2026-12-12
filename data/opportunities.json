@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:01:56.940Z",
+  "generatedAt": "2026-12-12T06:00:18.751Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,6 +108,54 @@
       "relevanceScore": 90
     },
     {
+      "id": "remoteok-1138861",
+      "title": "Director, Production Engineering",
+      "company": "Tailscale",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861",
+      "postedDate": "2026-12-11T01:20:20+00:00",
+      "keywords": [
+        "programming"
+      ],
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1138858",
+      "title": "Director, Customer Services",
+      "company": "Elation Health",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858",
+      "postedDate": "2026-12-11T00:20:21+00:00",
+      "keywords": [
+        "customer support"
+      ],
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1138857",
+      "title": "Senior Creative Director",
+      "company": "Vonage",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-creative-director-vonage-1138857",
+      "postedDate": "2026-12-11T00:00:22+00:00",
+      "keywords": [
+        "marketing"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138789",
       "title": "Director of Partner Engagement",
       "company": "PeopleGrove",
@@ -177,22 +225,6 @@
         "recruiter",
         "engineer",
         "digital nomad"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138706",
-      "title": "Head of Product",
-      "company": "Impruvon",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
-      "postedDate": "2026-12-07T08:00:07+00:00",
-      "keywords": [
-        "product"
       ],
       "relevanceScore": 65
     }
