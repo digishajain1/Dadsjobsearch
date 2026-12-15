@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:55:12.284Z",
+  "generatedAt": "2026-12-15T10:14:20.644Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,6 +108,22 @@
       "relevanceScore": 90
     },
     {
+      "id": "remoteok-1138908",
+      "title": "Regional Sales Director - Commercial, New York",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908",
+      "postedDate": "2026-12-13T17:00:09+00:00",
+      "keywords": [
+        "sales"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138884",
       "title": "PV Project Director",
       "company": "Ergomed",
@@ -152,22 +168,6 @@
       "postedDate": "2026-12-11T00:20:21+00:00",
       "keywords": [
         "customer support"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138857",
-      "title": "Senior Creative Director",
-      "company": "Vonage",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-creative-director-vonage-1138857",
-      "postedDate": "2026-12-11T00:00:22+00:00",
-      "keywords": [
-        "marketing"
       ],
       "relevanceScore": 65
     },
