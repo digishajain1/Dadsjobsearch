@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:02:45.833Z",
+  "generatedAt": "2026-12-16T21:18:18.030Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -124,6 +124,22 @@
       "relevanceScore": 70
     },
     {
+      "id": "remoteok-1138985",
+      "title": "Product Marketing Operations Director",
+      "company": "Workiva",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
+      "postedDate": "2026-12-15T06:40:21+00:00",
+      "keywords": [
+        "marketing"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138961",
       "title": "Director of Marketing - Clinical Data",
       "company": "Veeva Systems",
@@ -184,22 +200,6 @@
       "postedDate": "2026-12-11T21:40:08+00:00",
       "keywords": [
         "exec"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138861",
-      "title": "Director, Production Engineering",
-      "company": "Tailscale",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861",
-      "postedDate": "2026-12-11T01:20:20+00:00",
-      "keywords": [
-        "programming"
       ],
       "relevanceScore": 65
     }
