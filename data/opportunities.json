@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:14:20.644Z",
+  "generatedAt": "2026-12-16T06:02:45.833Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,6 +108,54 @@
       "relevanceScore": 90
     },
     {
+      "id": "remoteok-1138923",
+      "title": "VP Sales, Audit Workflow",
+      "company": "Thomson Reuters",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-vp-sales-audit-workflow-thomson-reuters-1138923",
+      "postedDate": "2026-12-14T10:40:45+00:00",
+      "keywords": [
+        "customer support"
+      ],
+      "relevanceScore": 70
+    },
+    {
+      "id": "remoteok-1138961",
+      "title": "Director of Marketing - Clinical Data",
+      "company": "Veeva Systems",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-of-marketing-clinical-data-veeva-systems-1138961",
+      "postedDate": "2026-12-14T22:40:20+00:00",
+      "keywords": [
+        "marketing"
+      ],
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1138954",
+      "title": "Media Operations Associate Director",
+      "company": "EVERSANA",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
+      "postedDate": "2026-12-14T20:20:21+00:00",
+      "keywords": [
+        "exec"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138908",
       "title": "Regional Sales Director - Commercial, New York",
       "company": "ClickHouse",
@@ -152,67 +200,6 @@
       "postedDate": "2026-12-11T01:20:20+00:00",
       "keywords": [
         "programming"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138858",
-      "title": "Director, Customer Services",
-      "company": "Elation Health",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858",
-      "postedDate": "2026-12-11T00:20:21+00:00",
-      "keywords": [
-        "customer support"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138789",
-      "title": "Director of Partner Engagement",
-      "company": "PeopleGrove",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-of-partner-engagement-peoplegrove-1138789",
-      "postedDate": "2026-12-09T00:20:18+00:00",
-      "keywords": [
-        "customer support"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138785",
-      "title": "Head of Design Growth",
-      "company": "Owner.com",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
-      "postedDate": "2026-12-09T00:00:11+00:00",
-      "keywords": [
-        "design",
-        "marketing",
-        "ios",
-        "sys admin",
-        "infosec",
-        "recruiter",
-        "dev",
-        "finance",
-        "mobile",
-        "exec",
-        "android",
-        "sales",
-        "shopify",
-        "digital nomad"
       ],
       "relevanceScore": 65
     }
