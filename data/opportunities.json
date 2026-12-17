@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:22:14.733Z",
+  "generatedAt": "2026-12-17T17:59:36.659Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -136,22 +136,6 @@
       "postedDate": "2026-12-16T05:20:07+00:00",
       "keywords": [
         "product"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138985",
-      "title": "Product Marketing Operations Director",
-      "company": "Workiva",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
-      "postedDate": "2026-12-15T06:40:21+00:00",
-      "keywords": [
-        "marketing"
       ],
       "relevanceScore": 65
     },
