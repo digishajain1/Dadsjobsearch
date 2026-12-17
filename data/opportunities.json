@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:18:18.030Z",
+  "generatedAt": "2026-12-17T06:22:14.733Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -124,6 +124,22 @@
       "relevanceScore": 70
     },
     {
+      "id": "remoteok-1139033",
+      "title": "Sr. Director, Sales - Retail Analytics",
+      "company": "NielsenIQ",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033",
+      "postedDate": "2026-12-16T05:20:07+00:00",
+      "keywords": [
+        "product"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1138985",
       "title": "Product Marketing Operations Director",
       "company": "Workiva",
@@ -184,22 +200,6 @@
       "postedDate": "2026-12-13T17:00:09+00:00",
       "keywords": [
         "sales"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138884",
-      "title": "PV Project Director",
-      "company": "Ergomed",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-pv-project-director-ergomed-1138884",
-      "postedDate": "2026-12-11T21:40:08+00:00",
-      "keywords": [
-        "exec"
       ],
       "relevanceScore": 65
     }
