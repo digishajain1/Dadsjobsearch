@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:47:48.255Z",
+  "generatedAt": "2026-12-19T05:35:45.578Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,20 +108,20 @@
       "relevanceScore": 90
     },
     {
-      "id": "remoteok-1138923",
-      "title": "VP Sales, Audit Workflow",
-      "company": "Thomson Reuters",
+      "id": "remoteok-1139127",
+      "title": "Director, Data Science",
+      "company": "Calm.com",
       "location": "Remote",
       "type": "Executive",
       "sector": "Digital Infrastructure",
       "salaryLpa": 65,
       "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-vp-sales-audit-workflow-thomson-reuters-1138923",
-      "postedDate": "2026-12-14T10:40:45+00:00",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-data-science-calm-com-1139127",
+      "postedDate": "2026-12-18T02:40:18+00:00",
       "keywords": [
-        "customer support"
+        "programming"
       ],
-      "relevanceScore": 70
+      "relevanceScore": 65
     },
     {
       "id": "remoteok-1139114",
@@ -188,22 +188,6 @@
       "postedDate": "2026-12-14T20:20:21+00:00",
       "keywords": [
         "exec"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138908",
-      "title": "Regional Sales Director - Commercial, New York",
-      "company": "ClickHouse",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908",
-      "postedDate": "2026-12-13T17:00:09+00:00",
-      "keywords": [
-        "sales"
       ],
       "relevanceScore": 65
     }
