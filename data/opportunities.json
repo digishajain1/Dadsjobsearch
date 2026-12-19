@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:35:45.578Z",
+  "generatedAt": "2026-12-19T17:14:02.880Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,6 +108,22 @@
       "relevanceScore": 90
     },
     {
+      "id": "remoteok-1139215",
+      "title": "Director of AI Operations",
+      "company": "AppGate Cybersecurity, Inc.",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+      "postedDate": "2026-12-18T07:40:06+00:00",
+      "keywords": [
+        "devops"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1139127",
       "title": "Director, Data Science",
       "company": "Calm.com",
@@ -156,38 +172,6 @@
       "postedDate": "2026-12-16T05:20:07+00:00",
       "keywords": [
         "product"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138961",
-      "title": "Director of Marketing - Clinical Data",
-      "company": "Veeva Systems",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-of-marketing-clinical-data-veeva-systems-1138961",
-      "postedDate": "2026-12-14T22:40:20+00:00",
-      "keywords": [
-        "marketing"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1138954",
-      "title": "Media Operations Associate Director",
-      "company": "EVERSANA",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
-      "postedDate": "2026-12-14T20:20:21+00:00",
-      "keywords": [
-        "exec"
       ],
       "relevanceScore": 65
     }
