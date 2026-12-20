@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:14:02.880Z",
+  "generatedAt": "2026-12-20T05:29:09.946Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -106,6 +106,27 @@
         "telecom"
       ],
       "relevanceScore": 90
+    },
+    {
+      "id": "remoteok-1139245",
+      "title": "Director of M&A Accounting and Integration",
+      "company": "Karman Space & Defense",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-of-ma-accounting-and-integration-karman-space-defense-1139245",
+      "postedDate": "2026-12-19T00:00:37+00:00",
+      "keywords": [
+        "exec",
+        "accounting",
+        "design",
+        "sys admin",
+        "finance",
+        "digital nomad"
+      ],
+      "relevanceScore": 65
     },
     {
       "id": "remoteok-1139215",
