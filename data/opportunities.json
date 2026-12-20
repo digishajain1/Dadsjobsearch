@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:29:09.946Z",
+  "generatedAt": "2026-12-20T17:27:09.496Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -106,6 +106,22 @@
         "telecom"
       ],
       "relevanceScore": 90
+    },
+    {
+      "id": "remoteok-1139285",
+      "title": "RVP of Enterprise Sales",
+      "company": "SailPoint",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-rvp-of-enterprise-sales-sailpoint-1139285",
+      "postedDate": "2026-12-19T13:00:07+00:00",
+      "keywords": [
+        "product"
+      ],
+      "relevanceScore": 70
     },
     {
       "id": "remoteok-1139245",
