@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:32:29.997Z",
+  "generatedAt": "2026-12-23T06:23:48.097Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -189,22 +189,6 @@
         "sys admin",
         "finance",
         "digital nomad"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1139215",
-      "title": "Director of AI Operations",
-      "company": "AppGate Cybersecurity, Inc.",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
-      "postedDate": "2026-12-18T07:40:06+00:00",
-      "keywords": [
-        "devops"
       ],
       "relevanceScore": 65
     }
