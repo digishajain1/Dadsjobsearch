@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:33:35.478Z",
+  "generatedAt": "2026-12-24T19:05:42.095Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -124,20 +124,20 @@
       "relevanceScore": 70
     },
     {
-      "id": "remoteok-1139285",
-      "title": "RVP of Enterprise Sales",
-      "company": "SailPoint",
+      "id": "remoteok-1139462",
+      "title": "Head of CX Sales, APAC",
+      "company": "Zoom",
       "location": "Remote",
       "type": "Executive",
       "sector": "Digital Infrastructure",
       "salaryLpa": 65,
       "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-rvp-of-enterprise-sales-sailpoint-1139285",
-      "postedDate": "2026-12-19T13:00:07+00:00",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-cx-sales-apac-zoom-1139462",
+      "postedDate": "2026-12-23T15:00:22+00:00",
       "keywords": [
-        "product"
+        "sales"
       ],
-      "relevanceScore": 70
+      "relevanceScore": 65
     },
     {
       "id": "remoteok-1139440",
@@ -184,22 +184,6 @@
       "postedDate": "2026-12-21T03:00:09+00:00",
       "keywords": [
         "devops"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1139300",
-      "title": "Director, Strategic Planning",
-      "company": "EVERSANA",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-strategic-planning-eversana-1139300",
-      "postedDate": "2026-12-20T02:00:08+00:00",
-      "keywords": [
-        "exec"
       ],
       "relevanceScore": 65
     }
