@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:44:35.608Z",
+  "generatedAt": "2026-12-25T18:54:44.404Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,20 +108,36 @@
       "relevanceScore": 90
     },
     {
-      "id": "remoteok-1139454",
-      "title": "VP, AI Safety",
-      "company": "CrowdStrike",
+      "id": "remoteok-1139518",
+      "title": "Director, Account Management - Digital Partnerships & Fintech",
+      "company": "Mastercard",
       "location": "Remote",
       "type": "Executive",
       "sector": "Digital Infrastructure",
       "salaryLpa": 65,
       "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
-      "postedDate": "2026-12-23T05:00:22+00:00",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-account-management-digital-partnerships-fintech-mastercard-1139518",
+      "postedDate": "2026-12-24T16:00:22+00:00",
       "keywords": [
-        "devops"
+        "product"
       ],
-      "relevanceScore": 70
+      "relevanceScore": 65
+    },
+    {
+      "id": "remoteok-1139512",
+      "title": "Director - Sportsbook CRM",
+      "company": "Hard Rock Digital",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-sportsbook-crm-hard-rock-digital-1139512",
+      "postedDate": "2026-12-24T13:20:21+00:00",
+      "keywords": [
+        "marketing"
+      ],
+      "relevanceScore": 65
     },
     {
       "id": "remoteok-1139492",
@@ -184,22 +200,6 @@
       "postedDate": "2026-12-23T15:00:22+00:00",
       "keywords": [
         "sales"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1139440",
-      "title": "Director, Corporate Strategy",
-      "company": "Lyra Health",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-corporate-strategy-lyra-health-1139440",
-      "postedDate": "2026-12-23T00:20:20+00:00",
-      "keywords": [
-        "programming"
       ],
       "relevanceScore": 65
     }
