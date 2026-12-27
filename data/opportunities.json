@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:47:34.912Z",
+  "generatedAt": "2026-12-27T06:17:34.782Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,6 +108,22 @@
       "relevanceScore": 90
     },
     {
+      "id": "remoteok-1139536",
+      "title": "Director, Federal PPS & Partner Delivery (Remote)",
+      "company": "CrowdStrike",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
+      "postedDate": "2026-12-26T01:40:21+00:00",
+      "keywords": [
+        "devops"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1139518",
       "title": "Director, Account Management - Digital Partnerships & Fintech",
       "company": "Mastercard",
@@ -184,22 +200,6 @@
       "postedDate": "2026-12-23T20:00:21+00:00",
       "keywords": [
         "product"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1139462",
-      "title": "Head of CX Sales, APAC",
-      "company": "Zoom",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-cx-sales-apac-zoom-1139462",
-      "postedDate": "2026-12-23T15:00:22+00:00",
-      "keywords": [
-        "sales"
       ],
       "relevanceScore": 65
     }
