@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:32:40.737Z",
+  "generatedAt": "2026-12-29T20:16:59.450Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,6 +108,22 @@
       "relevanceScore": 90
     },
     {
+      "id": "remoteok-1139541",
+      "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "company": "PDI Technologies",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "postedDate": "2026-12-28T12:40:21+00:00",
+      "keywords": [
+        "programming"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1139536",
       "title": "Director, Federal PPS & Partner Delivery (Remote)",
       "company": "CrowdStrike",
@@ -184,22 +200,6 @@
       "postedDate": "2026-12-24T01:00:21+00:00",
       "keywords": [
         "marketing"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1139480",
-      "title": "Head of Product and Technology Finance",
-      "company": "Zoom",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-head-of-product-and-technology-finance-zoom-1139480",
-      "postedDate": "2026-12-23T20:00:21+00:00",
-      "keywords": [
-        "product"
       ],
       "relevanceScore": 65
     }
