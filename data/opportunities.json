@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:04:00.879Z",
+  "generatedAt": "2027-01-01T07:27:36.280Z",
   "metadata": {
     "salaryFloorLpa": 60,
     "executiveCompaniesCovered": [
@@ -108,6 +108,22 @@
       "relevanceScore": 90
     },
     {
+      "id": "remoteok-1139611",
+      "title": "Enterprise Account Director, Department of Defense",
+      "company": "Yubico Inc.",
+      "location": "Remote",
+      "type": "Executive",
+      "sector": "Digital Infrastructure",
+      "salaryLpa": 65,
+      "source": "RemoteOK",
+      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611",
+      "postedDate": "2026-12-31T00:30:02+00:00",
+      "keywords": [
+        "devops"
+      ],
+      "relevanceScore": 65
+    },
+    {
       "id": "remoteok-1139589",
       "title": "Sales Engineering Director - Emerging Markets",
       "company": "Zscaler",
@@ -184,22 +200,6 @@
       "postedDate": "2026-12-24T16:00:22+00:00",
       "keywords": [
         "product"
-      ],
-      "relevanceScore": 65
-    },
-    {
-      "id": "remoteok-1139512",
-      "title": "Director - Sportsbook CRM",
-      "company": "Hard Rock Digital",
-      "location": "Remote",
-      "type": "Executive",
-      "sector": "Digital Infrastructure",
-      "salaryLpa": 65,
-      "source": "RemoteOK",
-      "url": "https://remoteok.comhttps://remoteOK.com/remote-jobs/remote-director-sportsbook-crm-hard-rock-digital-1139512",
-      "postedDate": "2026-12-24T13:20:21+00:00",
-      "keywords": [
-        "marketing"
       ],
       "relevanceScore": 65
     }
